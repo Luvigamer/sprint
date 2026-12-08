@@ -6,7 +6,7 @@ Application web de gestion du festival **UnReal Games** organisé par l'associat
 ## Équipe & Organisation Agile (Groupe X)
 * **Membres du groupe :** Prénom Nom 1, Prénom Nom 2, Prénom Nom 3, Prénom 
 Nom 4
-* **Tableau Trello / Planner :** [Lien vers votre tableau Trello]
+* **Tableau Trello / Planner :** https://wuw-luvi.vercel.app/partage/B-q_DCxt4HBbFTPrjo3Il1i8P-K6Rrhg
 * **Module spécifique (Sprint 5) :** [Ex. Gestion des places et jauge par table / 
 Créneaux horaires / Espace MJ / Dashboard & Export CSV]
 ---
