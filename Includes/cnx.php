@@ -1,27 +1,18 @@
 <?php
-// Le mot de passe SQL est fourni par l'environnement local.
-$motDePasse = getenv('UNREAL_DB_PASSWORD');
-if ($motDePasse === false || $motDePasse === '') {
-    http_response_code(500);
-    exit('Connexion à la base indisponible.');
-}
+$serveur = 'localhost';
+$base = 'bdd_unreal_groupeX';
+$utilisateur = 'user_unreal_gX';
 
-$hote = getenv('UNREAL_DB_HOST') ?: 'localhost';
-$port = getenv('UNREAL_DB_PORT') ?: '3306';
+// PHP lit le mot de passe configuré sur la machine.
+$motDePasse = getenv('UNREAL_DB_PASSWORD');
 
 try {
     $cnx = new PDO(
-        "mysql:host=$hote;port=$port;dbname=bdd_unreal_groupeX;charset=utf8mb4",
-        'user_unreal_gX',
-        $motDePasse,
-        [
-            PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
-            PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
-            PDO::ATTR_EMULATE_PREPARES => false,
-        ]
+        "mysql:host=$serveur;dbname=$base;charset=utf8mb4",
+        $utilisateur,
+        $motDePasse
     );
-} catch (PDOException $exception) {
-    error_log('UnReal Games : échec de la connexion PDO.');
+} catch (PDOException $erreur) {
     http_response_code(500);
     exit('Connexion à la base indisponible.');
 }
