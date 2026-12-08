@@ -1,15 +1,9 @@
-# UnReal Games — Festival de Jeux de Rôle (RPG-PLAYERS)
-Application web de gestion du festival **UnReal Games** organisé par l'association 
-**RPG-PLAYERS** (Lackrum, Calvados) les **22 et 23 mars 2027**.
----
-## Équipe & Organisation Agile (Groupe X)
-* **Membres du groupe :** Prénom Nom 1, Prénom Nom 2, Prénom Nom 3, Prénom 
-Nom 4
-* **Tableau Trello / Planner :** [Lien vers votre tableau Trello]
-* **Module spécifique (Sprint 5) :** [Ex. Gestion des places et jauge par table / 
-Créneaux horaires / Espace MJ / Dashboard & Export CSV]
----
-## Technologies utilisées
-* **Front-end :** HTML5, CSS3, Bootstrap 5, JavaScript natif (Vanilla JS / `fetch`)
-* **Back-end :** PHP 8 (PDO)
-* **Base de données :** MySQL / MariaDB (`bdd_unreal_groupeX`)
+# UnReal Games — Sprint 1
+
+1. Vérifier le numéro de groupe. Remplacer le `X` dans le nom du dossier, le script SQL et `Includes/cnx.php` lorsque le numéro est confirmé.
+2. Préparer une copie privée de `BDD_sql/bdd_unreal.sql`. Remplacer `__MOT_DE_PASSE_SQL__` par un mot de passe dédié et `__HASH_ADMIN__` par le résultat de `password_hash($motDePasseAdmin, PASSWORD_DEFAULT)` en PHP. Le compte du site s'appelle `admin`. Ses identifiants sont distincts du compte SQL.
+3. Démarrer MySQL ou MariaDB dans WampServer et importer la copie privée dans phpMyAdmin avec un compte habilité à créer une base et un utilisateur. Garder la copie privée hors du dépôt.
+4. Fournir `UNREAL_DB_PASSWORD` à l'environnement de PHP avec le même mot de passe SQL. Les réglages facultatifs `UNREAL_DB_HOST` et `UNREAL_DB_PORT` valent par défaut `localhost` et `3306`.
+5. Vérifier dans phpMyAdmin les 14 jeux, 11 participants, 3 inscriptions de test et le compte admin. Le compte applicatif doit avoir les droits SELECT, INSERT, UPDATE et DELETE sur la base du projet.
+
+Les thèmes et les descriptions des jeux pourront être renseignés lorsque ces informations seront disponibles.
