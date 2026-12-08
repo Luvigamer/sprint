@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # UnReal Games — Festival de Jeux de Rôle (RPG-PLAYERS)
 Application web de gestion du festival **UnReal Games** organisé par l'association 
 **RPG-PLAYERS** (Lackrum, Calvados) les **22 et 23 mars 2027**.
