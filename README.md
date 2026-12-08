@@ -3,7 +3,11 @@ Application web de gestion du festival **UnReal Games** organisé par l'associat
 **RPG-PLAYERS** (Lackrum, Calvados) les **20 et 21 mars 2027**.
 ---
 ## Équipe & Organisation Agile (Groupe X)
+<<<<<<< HEAD
+* **Membres du groupe :** Gascoin Enzo, Vignaud Lucas, Ducros Maé
+=======
 * **Membres du groupe :** Prénom Nom 1, Prénom Nom 2, Prénom Nom 3
+>>>>>>> 18fa381591b11c2056e164da9db52e5a98455c36
 * **Tableau Trello / Planner :** https://wuw-luvi.vercel.app/partage/B-q_DCxt4HBbFTPrjo3Il1i8P-K6Rrhg
 * **Module spécifique (Sprint 5) :** [Ex. Gestion des places et jauge par table / 
 Créneaux horaires / Espace MJ / Dashboard & Export CSV]
