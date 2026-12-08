@@ -3,7 +3,7 @@
 $host = 'localhost';
 $port = 3306;
 $dbname = 'bdd_unreal_groupeX';
-$user = 'user_unreal_groupeX';
+$user = 'user_unreal_gX';
 $pass = getenv('UNREAL_DB_PASSWORD');
 $charset = 'utf8mb4';
 
