@@ -72,3 +72,15 @@ INSERT INTO jouer (id_participant, id_jeu) VALUES
     (1, 1),
     (1, 3),
     (2, 3);
+
+-- Compte admin du site : remplacer le marqueur par le hash PHP du mot de passe
+-- (résultat de password_hash) dans une copie privée avant import.
+INSERT INTO utilisateurs (login, mot_de_passe, role)
+VALUES ('admin', '__HASH_ADMIN__', 'admin');
+
+-- Compte SQL dédié utilisé par Includes/cnx.php (pas root) : remplacer le
+-- marqueur par un mot de passe privé avant import.
+CREATE USER IF NOT EXISTS 'user_unreal_gX'@'localhost'
+    IDENTIFIED BY '__MOT_DE_PASSE_SQL__';
+GRANT SELECT, INSERT, UPDATE, DELETE ON `bdd\_unreal\_groupeX`.*
+    TO 'user_unreal_gX'@'localhost';
